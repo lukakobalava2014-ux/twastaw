@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "skydeex",
+	"version": "${version}",
+	"name": "Skydeex",
+	"description": "Skeleton spawner ESP. Toggle with /skydeex.",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/skydeex/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.skydeex.SkydeexClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
