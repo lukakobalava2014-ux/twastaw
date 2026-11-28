@@ -6,6 +6,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skydeex-1.21.11-project/skydeex-1.21.11
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -20,5 +23,5 @@ jobs:
         with:
           name: skydeex-jar
           path: |
-            build/libs/*.jar
-            !build/libs/*-sources.jar
+            skydeex-1.21.11-project/skydeex-1.21.11/build/libs/*.jar
+            !skydeex-1.21.11-project/skydeex-1.21.11/build/libs/*-sources.jar
